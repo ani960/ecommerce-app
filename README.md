@@ -62,6 +62,10 @@ Authentication: Login / Register (JWT)
 Products: CRUD operations
 Cart: Add / Remove / Update items
 Orders: Create and manage orders
+
+
+
+
 📌 Key Highlights
 Designed using Clean Architecture for better separation of concerns
 Built secure and scalable REST APIs
@@ -72,8 +76,4 @@ Focused on performance, maintainability, and real-world usability
 📊 Advanced Admin Dashboard
 🐳 Docker Containerization
 ⚡ Caching with Redis
-👨‍💻 Author
 
-Anil Kumar
-Associate .NET Developer
-Karachi, Pakistan
